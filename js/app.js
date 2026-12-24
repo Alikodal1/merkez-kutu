@@ -1,3 +1,6 @@
+/* === ANA SAYFA HERO SLIDER ===
+   Makine görsellerini (.hero-slide) ok butonlarıyla ve 4 saniyede bir
+   otomatik olarak değiştirir. Slider olmayan sayfalarda hiçbir şey yapmaz. */
 document.addEventListener("DOMContentLoaded", function () {
   const slides = document.querySelectorAll(".hero-slide");
   const prevBtn = document.querySelector(".prev-arrow");
@@ -6,16 +9,19 @@ document.addEventListener("DOMContentLoaded", function () {
   let currentIndex = 0;
   let slideInterval; // Otomatik geçiş zamanlayıcısı
 
+  /* Seçilen slaytı gösterir, diğerlerini gizler */
   function showSlide(index) {
     slides.forEach(slide => slide.classList.remove("active"));
     slides[index].classList.add("active");
   }
 
+  /* Bir sonraki slayta geçer (sondan başa döner) */
   function nextSlide() {
     currentIndex = (currentIndex + 1) % slides.length;
     showSlide(currentIndex);
   }
 
+  /* Bir önceki slayta geçer (baştan sona döner) */
   function prevSlide() {
     currentIndex = (currentIndex - 1 + slides.length) % slides.length;
     showSlide(currentIndex);
@@ -55,6 +61,10 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
 
+/* === ESKİ SLIDER + MOBİL MENÜ ===
+   Üstteki slider kısmı .slides / .slide / .next / .prev sınıflarını arar;
+   bu sınıflar şu an hiçbir sayfada yok, o yüzden çalışmaz.
+   Alttaki hamburger menü kısmı bütün sayfalarda kullanılıyor. */
 document.addEventListener("DOMContentLoaded", () => {
   /* ── Makine slider (sadece slider olan sayfada çalışır) ── */
   const slides = document.querySelector(".slides");
@@ -64,6 +74,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   let index = 0;
 
+  /* Slayt şeridini kaydırır */
   function update() {
     if (slides) {
       slides.style.transform = `translateX(-${index * 100}vw)`;
@@ -100,6 +111,8 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 });
 
+/* === ÜRETİM SAYFASI: VİDEO OYNATMA VE KATEGORİ FİLTRESİ ===
+   (Aşağıdaki eski dosya adı başlığı bu bölümü anlatıyor.) */
 /* ============================================================
    baski-hizmetleri.js
    Merkez Kutu – Baskı Hizmetleri Sayfası

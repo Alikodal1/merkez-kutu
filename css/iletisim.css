@@ -3,6 +3,7 @@
     padding: 80px 0;
 }
 
+/* Sayfayı bilgi ve hızlı iletişim olarak iki sütuna böler */
 .contact-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -11,18 +12,21 @@
     align-items: start;
 }
 
+/* Sol sütun başlığı */
 .contact-info h1 {
     margin-bottom: 20px;
     font-size: 28px;
     color: #111;
 }
 
+/* Adres ve telefon satırları */
 .contact-info p {
     margin-bottom: 12px;
     color: #555;
     font-size: 15px;
 }
 
+/* Kalın etiketler (Adres:, Telefon: vb.) */
 .contact-info strong {
     color: #222;
 }
@@ -37,11 +41,13 @@
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
 }
 
+/* Google Harita çerçevesi */
 .map iframe {
     border-radius: 8px;
     display: block;
 }
 
+/* "Yol Tarifi Al" butonu */
 .directions-btn {
     display: block;
     text-align: center;
@@ -57,6 +63,7 @@
     transition: all 0.3s ease;
 }
 
+/* Yol tarifi butonunun üzerine gelince rengi */
 .directions-btn:hover {
     background-color: #a11b1b;
     /* Merkez Kutu amblem kırmızısı */
@@ -73,6 +80,7 @@
     border: 1px solid #e9ecef;
 }
 
+/* Hızlı iletişim kutusu başlığı */
 .contact-form-wrapper h2 {
     font-size: 24px;
     font-weight: 700;
@@ -88,6 +96,7 @@
     margin-top: 20px;
 }
 
+/* WhatsApp butonu renkleri */
 .whatsapp-btn {
     background-color: #25d366;
     color: white;
@@ -110,6 +119,7 @@
     box-shadow: 0 6px 16px rgba(37, 211, 102, 0.3);
 }
 
+/* Telefon arama butonu renkleri */
 .phone-btn {
     background-color: #0056b3;
     color: white;
@@ -132,6 +142,7 @@
     box-shadow: 0 6px 16px rgba(0, 86, 179, 0.3);
 }
 
+/* İkinci telefon butonu (şu an sayfada kullanılmıyor) */
 .phone-btn-alt {
     background-color: #222222;
     color: white;

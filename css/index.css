@@ -1,6 +1,7 @@
 /* HERO */
 
 
+/* Hero metin alanının genişlik sınırı */
 .hero-content {
     width: 100%;
     max-width: 800px;
@@ -16,6 +17,7 @@
     overflow: hidden;
 }
 
+/* Hero'yu solda metin, sağda slider olacak şekilde iki sütuna böler */
 .hero-container {
     display: flex;
     align-items: center;
@@ -29,6 +31,7 @@
     max-width: 550px;
 }
 
+/* Başlığın üstündeki küçük "AMBALAJ & MATBAA" etiketi */
 .hero-category {
     display: inline-block;
     font-size: 14px;
@@ -40,6 +43,7 @@
     margin-bottom: 15px;
 }
 
+/* Ana büyük başlık */
 .hero-title {
     font-size: 42px;
     font-weight: 700;
@@ -48,6 +52,7 @@
     margin-bottom: 20px;
 }
 
+/* Başlık altındaki açıklama metni */
 .hero-description {
     font-size: 16px;
     color: #555555;
@@ -61,6 +66,7 @@
     gap: 15px;
 }
 
+/* İki hero butonunun ortak ölçü ve köşe ayarları */
 .hero-btn-primary,
 .hero-btn-outline {
     display: inline-block;
@@ -72,23 +78,27 @@
     transition: all 0.3s ease;
 }
 
+/* Dolu kırmızı ana buton */
 .hero-btn-primary {
     background-color: #a11b1b;
     color: #ffffff;
     border: 2px solid #a11b1b;
 }
 
+/* Ana butonun üzerine gelince rengi */
 .hero-btn-primary:hover {
     background-color: #851515;
     border-color: #851515;
 }
 
+/* Çerçeveli ikincil buton */
 .hero-btn-outline {
     background-color: transparent;
     color: #2b2b2b;
     border: 2px solid #dddddd;
 }
 
+/* Çerçeveli butonun üzerine gelince dolması */
 .hero-btn-outline:hover {
     border-color: #2b2b2b;
 }
@@ -123,12 +133,14 @@
 /* =================================
    SLAYT VE MAKİNE GÖRSELİ
    ================================*/
+/* Slaytlar varsayılan olarak gizli */
 .hero-slide {
     display: none;
     width: 100%;
     /* Slayt alanı kapsayıcıya tam oturur */
 }
 
+/* Sadece aktif slayt görünür */
 .hero-slide.active {
     display: block;
 }
@@ -172,6 +184,7 @@
     justify-content: center;
 }
 
+/* Okun üzerine gelince renk değişimi */
 .hero-slider-arrow:hover {
     background-color: #a11b1b;
     color: #ffffff;
@@ -179,10 +192,12 @@
 }
 
 /* Okları taşan beyaz kartın iç/dış sınırına tam oturtur */
+/* Sol ok konumu */
 .prev-arrow {
     left: 10px;
 }
 
+/* Sağ ok konumu */
 .next-arrow {
     right: 10px;
 }
@@ -200,6 +215,7 @@
 
 /* --- MOBİL UYUM (RESPONSIVE) --- */
 @media (max-width: 992px) {
+    /* Tablette hero tek sütuna düşer */
     .hero-container {
         flex-direction: column;
         text-align: center;
@@ -223,6 +239,7 @@
         min-height: auto;
     }
 
+    /* Tablette slider görseli kısalır */
     .hero-slide img {
         height: 250px;
     }
@@ -237,11 +254,13 @@
 }
 
 @media (max-width: 576px) {
+    /* Telefonda hero butonları düzeni */
     .hero-buttons {
         flex-direction: column;
         width: 100%;
     }
 
+    /* Telefonda başlık küçülür */
     .hero-title {
         font-size: 28px;
     }
@@ -270,6 +289,7 @@
     transition: .3s;
 }
 
+/* Butonun üzerine gelince rengi */
 .btn:hover {
     background: #ef233c;
 }
@@ -291,6 +311,7 @@
     background: #f5f5f5;
 }
 
+/* Hizmet kartlarını ızgaraya dizer */
 .category-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -304,6 +325,7 @@
     display: block;
 }
 
+/* Hizmet kartının kutu görünümü */
 .category-card {
     background: white;
     padding: 40px 20px;
@@ -315,6 +337,7 @@
     /* Tüm kartların eşit yükseklikte kalmasını sağlar */
 }
 
+/* Kart açıklama yazısı */
 .category-card p {
     margin-top: 12px;
     font-size: 14px;
@@ -364,6 +387,7 @@
     border-bottom: 3px solid #a11b1b;
 }
 
+/* İstatistikleri yan yana sütunlara dizer */
 .stats-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -371,6 +395,7 @@
     text-align: center;
 }
 
+/* Tek istatistik kutusu */
 .stat-item {
     display: flex;
     flex-direction: column;
@@ -378,6 +403,7 @@
     justify-content: center;
 }
 
+/* Büyük rakam / değer */
 .stat-number {
     font-size: 42px;
     font-weight: 800;
@@ -387,6 +413,7 @@
     line-height: 1;
 }
 
+/* Rakamın altındaki açıklama */
 .stat-label {
     font-size: 14px;
     font-weight: 600;
@@ -404,6 +431,7 @@
     overflow: hidden;
 }
 
+/* Teklif şeridinde metin solda, butonlar sağda */
 .cta-banner-content {
     display: flex;
     justify-content: space-between;
@@ -411,6 +439,7 @@
     gap: 30px;
 }
 
+/* Teklif şeridi başlığı */
 .cta-text h2 {
     font-size: 28px;
     font-weight: 700;
@@ -418,18 +447,21 @@
     color: #ffffff;
 }
 
+/* Teklif şeridi açıklaması */
 .cta-text p {
     font-size: 15px;
     color: #aaaaaa;
     margin: 0;
 }
 
+/* Teklif şeridi buton grubu */
 .cta-buttons {
     display: flex;
     gap: 15px;
     flex-shrink: 0;
 }
 
+/* "İletişime Geçin" butonu */
 .cta-btn-primary {
     background-color: #a11b1b;
     color: #ffffff;
@@ -448,6 +480,7 @@
     box-shadow: 0 6px 20px rgba(217, 4, 41, 0.5);
 }
 
+/* "WhatsApp ile Görüşün" butonu */
 .cta-btn-whatsapp {
     background-color: #25d366;
     /* WhatsApp yeşili */
@@ -469,16 +502,19 @@
 
 /* RESPONSIVE (MOBİL UYUM) */
 @media (max-width: 992px) {
+    /* Tablette istatistik düzeni */
     .stats-grid {
         grid-template-columns: repeat(2, 1fr);
         gap: 40px;
     }
 
+    /* Tablette teklif şeridi alt alta dizilir */
     .cta-banner-content {
         flex-direction: column;
         text-align: center;
     }
 
+    /* Tablette teklif butonları düzeni */
     .cta-buttons {
         width: 100%;
         justify-content: center;
@@ -486,15 +522,18 @@
 }
 
 @media (max-width: 576px) {
+    /* Telefonda istatistikler tek sütun */
     .stats-grid {
         grid-template-columns: 1fr;
     }
 
+    /* Telefonda teklif butonları alt alta */
     .cta-buttons {
         flex-direction: column;
         width: 100%;
     }
 
+    /* Telefonda teklif butonları tam genişlik */
     .cta-btn-primary,
     .cta-btn-whatsapp {
         width: 100%;
@@ -505,6 +544,7 @@
 
 /* RESPONSIVE */
 @media(max-width: 900px) {
+    /* 900px altında hizmet kartları 2 sütun */
     .category-grid {
         grid-template-columns: repeat(2, 1fr);
     }
@@ -512,10 +552,12 @@
 
 /*mobilde menü gizler*/
 @media(max-width: 600px) {
+    /* Telefonda hizmet kartları tek sütun */
     .category-grid {
         grid-template-columns: 1fr;
     }
 
+    /* 600px altında menü kapalı başlar (☰ ile açılır) */
     .nav-links {
         display: none;
     }
