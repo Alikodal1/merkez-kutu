@@ -294,6 +294,21 @@
     background: #ef233c;
 }
 
+/* Hero'daki ikincil buton: .btn kırmızısını ezip çerçeveli görünüm verir,
+   böylece "Hizmetlerimizi Keşfedin" ana aksiyon olarak öne çıkar */
+.hero-buttons .btn.hero-btn-outline {
+    background: transparent;
+    color: #2b2b2b;
+    border: 2px solid #cfcfcf;
+}
+
+/* İkincil butonun üzerine gelince koyu dolgu */
+.hero-buttons .btn.hero-btn-outline:hover {
+    background: #2b2b2b;
+    color: #ffffff;
+    border-color: #2b2b2b;
+}
+
 /* ABOUT SHORT */
 .about-short {
     background-color: tomato;
@@ -560,5 +575,119 @@
     /* 600px altında menü kapalı başlar (☰ ile açılır) */
     .nav-links {
         display: none;
+    }
+}
+
+/* ==========================================================
+   GÜVEN ŞERİDİ: TESİS VE MAKİNE PARKURU
+   ========================================================== */
+
+/* Bölümün zemini ve boşlukları */
+.trust-section {
+    background: #f7f7f5;
+    padding: 70px 0;
+}
+
+/* Ortalanmış başlık alanı */
+.trust-header {
+    text-align: center;
+    max-width: 760px;
+    margin: 0 auto 40px;
+}
+
+/* Başlığın üstündeki küçük kırmızı etiket */
+.trust-tag {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+    color: #a11b1b;
+    margin-bottom: 12px;
+}
+
+/* Bölüm başlığı */
+.trust-header h2 {
+    font-size: 30px;
+    color: #111111;
+    margin-bottom: 14px;
+    line-height: 1.3;
+}
+
+/* Bölüm açıklaması */
+.trust-header p {
+    color: #555555;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+/* Makine kutularını 5 sütuna dizer */
+.trust-machines {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+}
+
+/* Tek makine kutusu: üstte kırmızı çizgi */
+.trust-machines li {
+    background: #ffffff;
+    border: 1px solid #e6e6e4;
+    border-top: 3px solid #a11b1b;
+    border-radius: 8px;
+    padding: 20px 14px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+/* Makine adı */
+.trust-machines strong {
+    font-size: 15px;
+    color: #111111;
+}
+
+/* Makinenin işlevi */
+.trust-machines span {
+    font-size: 13px;
+    color: #777777;
+}
+
+/* Alttaki iki yönlendirme linki */
+.trust-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+/* Yönlendirme linki görünümü */
+.trust-link {
+    color: #a11b1b;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* Linkin üzerine gelince altı çizilir */
+.trust-link:hover {
+    text-decoration: underline;
+}
+
+/* Tablette makineler 3 sütun */
+@media (max-width: 992px) {
+    .trust-machines {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Telefonda makineler 2 sütun, başlık küçülür */
+@media (max-width: 576px) {
+    .trust-machines {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .trust-header h2 {
+        font-size: 24px;
     }
 }

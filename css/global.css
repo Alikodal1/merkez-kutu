@@ -288,3 +288,89 @@ body {
         margin: 15px 0;
     }
 }
+
+/* ==========================================================
+   SABİT HIZLI İLETİŞİM BUTONLARI (sağ alt köşe, her sayfada)
+   ========================================================== */
+
+/* Butonları sağ alta sabitleyen kapsayıcı */
+.quick-float {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 2000;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 12px;
+}
+
+/* Ortak yuvarlak buton görünümü */
+.float-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-width: 56px;
+    height: 56px;
+    padding: 0 16px;
+    border-radius: 28px;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Üzerine gelince hafif yükselme */
+.float-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.3);
+}
+
+/* Buton içindeki ikon boyutu */
+.float-btn svg {
+    width: 26px;
+    height: 26px;
+    flex-shrink: 0;
+}
+
+/* WhatsApp butonu: yeşil, masaüstünde yazılı */
+.float-whatsapp {
+    background-color: #25d366;
+}
+
+/* Arama butonu: marka kırmızısı, sadece mobilde görünür */
+.float-call {
+    display: none;
+    background-color: #a11b1b;
+    padding: 0;
+    width: 56px;
+}
+
+/* Telefonda: WhatsApp sadece ikon, arama butonu açılır */
+@media (max-width: 768px) {
+    .quick-float {
+        right: 16px;
+        bottom: 16px;
+    }
+
+    .float-whatsapp {
+        padding: 0;
+        width: 56px;
+    }
+
+    .float-whatsapp .float-label {
+        display: none;
+    }
+
+    .float-call {
+        display: flex;
+    }
+
+    /* Sabit butonlar footer linklerinin üstüne binmesin */
+    .custom-minimal-footer {
+        padding-bottom: 150px;
+    }
+}

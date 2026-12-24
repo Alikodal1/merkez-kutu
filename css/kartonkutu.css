@@ -14,7 +14,11 @@
 .catalog-item {
     text-align: center;
     overflow: hidden;
-    cursor: pointer;
+    background: #ffffff;
+    border: 1px solid #ececec;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
 }
 
 /* Ürün görselini sabit yükseklikte kırparak gösterir */
@@ -27,8 +31,10 @@
 
 /* Ürün adı */
 .catalog-item h3 {
-    margin-top: 15px;
-    font-weight: 500;
+    margin-top: 0;
+    font-weight: 600;
+    font-size: 18px;
+    color: #111111;
 }
 
 /* Üzerine gelince görsel hafif büyür */
@@ -49,5 +55,134 @@
     /* Telefonda tek sütun */
     .catalog-grid {
         grid-template-columns: 1fr;
+    }
+}
+
+/* Sayfa başlığı bandı: açık gri zemin, ortalanmış başlık */
+.page-hero {
+    background: linear-gradient(135deg, #f7f7f5 0%, #ececea 100%);
+    padding: 70px 0 60px;
+    text-align: center;
+    border-bottom: 1px solid #e4e4e2;
+}
+
+/* Başlığın üstündeki küçük kırmızı etiket */
+.page-hero-tag {
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    color: #a11b1b;
+    margin-bottom: 12px;
+}
+
+/* Sayfa başlığı */
+.page-hero h1 {
+    font-size: 38px;
+    font-weight: 700;
+    color: #111111;
+    margin-bottom: 15px;
+}
+
+/* Başlık altı açıklama */
+.page-hero p {
+    max-width: 640px;
+    margin: 0 auto;
+    color: #555555;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Kartın yazı alanı: başlık, açıklama ve buton */
+.catalog-body {
+    padding: 18px 20px 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+}
+
+/* Ürün kısa açıklaması */
+.catalog-body p {
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.55;
+    flex: 1;
+}
+
+/* Kart altındaki "Bu kutu için teklif al" butonu */
+.catalog-quote-btn {
+    display: inline-block;
+    align-self: center;
+    margin-top: 6px;
+    padding: 10px 22px;
+    border: 2px solid #a11b1b;
+    border-radius: 6px;
+    color: #a11b1b;
+    font-weight: 600;
+    font-size: 14px;
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+/* Teklif butonunun üzerine gelince dolu kırmızı */
+.catalog-quote-btn:hover {
+    background: #a11b1b;
+    color: #ffffff;
+}
+
+/* Katalog sonundaki özel teklif kutusu */
+.catalog-cta {
+    margin-top: 60px;
+    padding: 40px 30px;
+    text-align: center;
+    background: #1f1f1f;
+    color: #ffffff;
+    border-radius: 12px;
+}
+
+/* Özel teklif kutusu başlığı */
+.catalog-cta h2 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+/* Özel teklif kutusu açıklaması */
+.catalog-cta p {
+    color: #cccccc;
+    max-width: 600px;
+    margin: 0 auto 22px;
+    line-height: 1.6;
+}
+
+/* Özel teklif WhatsApp butonu */
+.catalog-cta-btn {
+    display: inline-block;
+    background: #25d366;
+    color: #ffffff;
+    padding: 14px 28px;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.25s ease;
+}
+
+/* Özel teklif butonunun üzerine gelince koyu yeşil */
+.catalog-cta-btn:hover {
+    background: #1ebe5a;
+}
+
+/* Telefonda başlık bandı ve teklif kutusu küçülür */
+@media (max-width: 600px) {
+    .page-hero {
+        padding: 50px 0 40px;
+    }
+
+    .page-hero h1 {
+        font-size: 28px;
+    }
+
+    .catalog-cta h2 {
+        font-size: 22px;
     }
 }
