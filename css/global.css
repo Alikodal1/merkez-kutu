@@ -234,6 +234,34 @@ body {
     color: #a11b1b;
 }
 
+/* Footer işletme bilgisi (ad, adres, telefon) */
+.footer-nap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    font-style: normal;
+    font-size: 13px;
+    color: #555555;
+    text-align: center;
+    line-height: 1.5;
+}
+
+.footer-nap strong {
+    color: #2b2b2b;
+    letter-spacing: 1px;
+}
+
+.footer-nap a {
+    color: #333333;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.footer-nap a:hover {
+    color: #a11b1b;
+}
+
 /* FOOTER RESPONSIVE (MOBİL UYUM) */
 @media (max-width: 850px) {
     /* Dar ekranda telif yazısı ve linkler alt alta dizilir */
